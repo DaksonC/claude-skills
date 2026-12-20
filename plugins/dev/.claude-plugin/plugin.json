@@ -1,0 +1,9 @@
+{
+  "name": "dev",
+  "version": "0.1.0",
+  "description": "Fluxos de feature, review, bug e segurança para qualquer projeto de software",
+  "author": {
+    "name": "DaksonC"
+  },
+  "repository": "https://github.com/DaksonC/claude-skills"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "daksonc-skills",
+  "description": "Skills do Cruz para agilizar o desenvolvimento de software com o Claude Code",
+  "owner": {
+    "name": "DaksonC"
+  },
+  "plugins": [
+    {
+      "name": "dev",
+      "source": "./plugins/dev",
+      "description": "Fluxos de feature, review, bug e segurança para qualquer projeto"
+    }
+  ]
+}
